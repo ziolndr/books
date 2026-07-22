@@ -8,8 +8,7 @@
     "book"
   ],
   "sources": [
-    "books",
-    "openlibrary"
+    "books"
   ],
   "tagline": "Find books by idea, voice, and meaning.",
   "placeholder": "Describe the thought, story, voice, or intellectual terrain.",
@@ -19,5 +18,7 @@
     "a practical history of systems that outgrew their founders"
   ],
   "accent": "#f4d7c5",
-  "renderer": "book-v1"
+  "renderer": "book-v1",
+  "mode": "passthrough",
+  "field_dir": "/Users/joeltroutii/ARBITER_VERTICAL_FIELDS/books"
 }

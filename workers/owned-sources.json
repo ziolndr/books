@@ -1,0 +1,7 @@
+{
+  "vertical": "books",
+  "sources": [
+    "books",
+    "openlibrary"
+  ]
+}
