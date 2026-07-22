@@ -1,0 +1,23 @@
+{
+  "slug": "books",
+  "name": "BOOKS",
+  "repo": "agi-books",
+  "domain": "books.actualgeneralintelligence.com",
+  "filter": "books",
+  "types": [
+    "book"
+  ],
+  "sources": [
+    "books",
+    "openlibrary"
+  ],
+  "tagline": "Find books by idea, voice, and meaning.",
+  "placeholder": "Describe the thought, story, voice, or intellectual terrain.",
+  "examples": [
+    "a book about power that does not flatter the powerful",
+    "fiction where identity is treated as architecture",
+    "a practical history of systems that outgrew their founders"
+  ],
+  "accent": "#f4d7c5",
+  "renderer": "book-v1"
+}

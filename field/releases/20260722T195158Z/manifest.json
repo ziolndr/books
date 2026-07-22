@@ -1,0 +1,951 @@
+{
+  "schema_version": 1,
+  "vertical": "books",
+  "product": "BOOKS",
+  "domain": "books.actualgeneralintelligence.com",
+  "renderer": "book-v1",
+  "release_id": "20260722T195158Z",
+  "created_at": "2026-07-22T19:51:59.633748+00:00",
+  "measurement": {
+    "dimensions": 72,
+    "use_freq": true
+  },
+  "admission": {
+    "types": [
+      "book"
+    ],
+    "bridge_sources": [
+      "books",
+      "openlibrary"
+    ]
+  },
+  "count": 76537,
+  "units": 115,
+  "shards": [
+    {
+      "source": "books",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/books/shard-000001/manifest.json",
+      "count": 640,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T08:09:26.038531+00:00"
+    },
+    {
+      "source": "books",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/books/shard-000002/manifest.json",
+      "count": 640,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T08:43:50.963486+00:00"
+    },
+    {
+      "source": "books",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/books/shard-000003/manifest.json",
+      "count": 640,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T09:21:10.970088+00:00"
+    },
+    {
+      "source": "books",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/books/shard-000004/manifest.json",
+      "count": 640,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T09:53:56.983242+00:00"
+    },
+    {
+      "source": "books",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/books/shard-000005/manifest.json",
+      "count": 640,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T10:25:09.373507+00:00"
+    },
+    {
+      "source": "books",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/books/shard-000006/manifest.json",
+      "count": 640,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T10:59:03.594992+00:00"
+    },
+    {
+      "source": "books",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/books/shard-000007/manifest.json",
+      "count": 640,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T11:33:24.512427+00:00"
+    },
+    {
+      "source": "books",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/books/shard-000008/manifest.json",
+      "count": 640,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T12:15:12.951719+00:00"
+    },
+    {
+      "source": "books",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/books/shard-000009/manifest.json",
+      "count": 640,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T12:46:03.471550+00:00"
+    },
+    {
+      "source": "books",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/books/shard-000010/manifest.json",
+      "count": 640,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T13:16:49.827736+00:00"
+    },
+    {
+      "source": "books",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/books/shard-000011/manifest.json",
+      "count": 640,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T13:47:46.321743+00:00"
+    },
+    {
+      "source": "books",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/books/shard-000012/manifest.json",
+      "count": 640,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T14:18:46.218887+00:00"
+    },
+    {
+      "source": "books",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/books/shard-000013/manifest.json",
+      "count": 640,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T14:49:59.577173+00:00"
+    },
+    {
+      "source": "books",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/books/shard-000014/manifest.json",
+      "count": 640,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T15:22:36.227036+00:00"
+    },
+    {
+      "source": "books",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/books/shard-000015/manifest.json",
+      "count": 640,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T15:53:43.765669+00:00"
+    },
+    {
+      "source": "books",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/books/shard-000016/manifest.json",
+      "count": 640,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T16:28:20.475255+00:00"
+    },
+    {
+      "source": "books",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/books/shard-000017/manifest.json",
+      "count": 640,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T17:07:18.127927+00:00"
+    },
+    {
+      "source": "books",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/books/shard-000018/manifest.json",
+      "count": 640,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T17:42:40.586671+00:00"
+    },
+    {
+      "source": "books",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/books/shard-000019/manifest.json",
+      "count": 640,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T18:20:47.840590+00:00"
+    },
+    {
+      "source": "books",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/books/shard-000020/manifest.json",
+      "count": 640,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T19:03:29.007234+00:00"
+    },
+    {
+      "source": "books",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/books/shard-000021/manifest.json",
+      "count": 640,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T19:41:30.469948+00:00"
+    },
+    {
+      "source": "books",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/books/shard-000022/manifest.json",
+      "count": 640,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T20:19:25.153778+00:00"
+    },
+    {
+      "source": "books",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/books/shard-000023/manifest.json",
+      "count": 640,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T20:54:12.988550+00:00"
+    },
+    {
+      "source": "books",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/books/shard-000024/manifest.json",
+      "count": 640,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T21:26:00.298889+00:00"
+    },
+    {
+      "source": "books",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/books/shard-000025/manifest.json",
+      "count": 640,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T22:34:11.570549+00:00"
+    },
+    {
+      "source": "books",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/books/shard-000026/manifest.json",
+      "count": 640,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T23:11:30.166432+00:00"
+    },
+    {
+      "source": "books",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/books/shard-000027/manifest.json",
+      "count": 640,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T23:42:18.048947+00:00"
+    },
+    {
+      "source": "books",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/books/shard-000028/manifest.json",
+      "count": 640,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-19T00:13:21.783741+00:00"
+    },
+    {
+      "source": "books",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/books/shard-000029/manifest.json",
+      "count": 640,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-19T00:50:31.904575+00:00"
+    },
+    {
+      "source": "books",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/books/shard-000030/manifest.json",
+      "count": 640,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-19T01:28:20.124874+00:00"
+    },
+    {
+      "source": "books",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/books/shard-000031/manifest.json",
+      "count": 640,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-19T02:06:19.825781+00:00"
+    },
+    {
+      "source": "books",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/books/shard-000032/manifest.json",
+      "count": 640,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-19T02:41:32.025875+00:00"
+    },
+    {
+      "source": "books",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/books/shard-000033/manifest.json",
+      "count": 640,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-19T03:20:09.591624+00:00"
+    },
+    {
+      "source": "books",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/books/shard-000034/manifest.json",
+      "count": 640,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-19T04:04:44.393515+00:00"
+    },
+    {
+      "source": "books",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/books/shard-000035/manifest.json",
+      "count": 640,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-19T04:37:10.103688+00:00"
+    },
+    {
+      "source": "books",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/books/shard-000036/manifest.json",
+      "count": 640,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-19T05:08:50.625890+00:00"
+    },
+    {
+      "source": "books",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/books/shard-000037/manifest.json",
+      "count": 640,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-19T05:43:54.988879+00:00"
+    },
+    {
+      "source": "books",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/books/shard-000038/manifest.json",
+      "count": 640,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-19T06:19:37.438214+00:00"
+    },
+    {
+      "source": "books",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/books/shard-000039/manifest.json",
+      "count": 640,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-19T07:00:28.084559+00:00"
+    },
+    {
+      "source": "books",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/books/shard-000040/manifest.json",
+      "count": 3808,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-19T15:14:07.180112+00:00"
+    },
+    {
+      "source": "books",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/books/shard-000041/manifest.json",
+      "count": 3808,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-19T15:24:45.775938+00:00"
+    },
+    {
+      "source": "books",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/books/shard-000042/manifest.json",
+      "count": 3808,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-19T15:36:38.100963+00:00"
+    },
+    {
+      "source": "books",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/books/shard-000043/manifest.json",
+      "count": 3808,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-19T15:50:37.498477+00:00"
+    },
+    {
+      "source": "books",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/books/shard-000044/manifest.json",
+      "count": 1000,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-19T15:54:40.235960+00:00"
+    },
+    {
+      "source": "books",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/books/shard-000045/manifest.json",
+      "count": 24,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-19T15:57:30.347325+00:00"
+    },
+    {
+      "source": "books",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/books/shard-000046/manifest.json",
+      "count": 1000,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-19T16:00:31.283692+00:00"
+    },
+    {
+      "source": "books",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/books/shard-000047/manifest.json",
+      "count": 24,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-19T16:03:27.179441+00:00"
+    },
+    {
+      "source": "books",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/books/shard-000048/manifest.json",
+      "count": 1000,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-19T16:06:34.964658+00:00"
+    },
+    {
+      "source": "books",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/books/shard-000049/manifest.json",
+      "count": 24,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-19T16:09:33.427907+00:00"
+    },
+    {
+      "source": "books",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/books/shard-000050/manifest.json",
+      "count": 1000,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-19T16:12:59.891257+00:00"
+    },
+    {
+      "source": "books",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/books/shard-000051/manifest.json",
+      "count": 24,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-19T16:16:13.229138+00:00"
+    },
+    {
+      "source": "books",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/books/shard-000052/manifest.json",
+      "count": 1000,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-19T16:19:23.862591+00:00"
+    },
+    {
+      "source": "books",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/books/shard-000053/manifest.json",
+      "count": 24,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-19T16:22:13.248814+00:00"
+    },
+    {
+      "source": "books",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/books/shard-000054/manifest.json",
+      "count": 1000,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-19T16:25:12.341520+00:00"
+    },
+    {
+      "source": "books",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/books/shard-000055/manifest.json",
+      "count": 24,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-19T16:27:49.767126+00:00"
+    },
+    {
+      "source": "books",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/books/shard-000056/manifest.json",
+      "count": 1000,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-19T16:30:41.193424+00:00"
+    },
+    {
+      "source": "books",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/books/shard-000057/manifest.json",
+      "count": 24,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-19T16:33:26.682672+00:00"
+    },
+    {
+      "source": "books",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/books/shard-000058/manifest.json",
+      "count": 1000,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-19T16:36:25.562800+00:00"
+    },
+    {
+      "source": "books",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/books/shard-000059/manifest.json",
+      "count": 24,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-19T16:39:15.229697+00:00"
+    },
+    {
+      "source": "books",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/books/shard-000060/manifest.json",
+      "count": 1000,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-19T16:42:16.958152+00:00"
+    },
+    {
+      "source": "books",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/books/shard-000061/manifest.json",
+      "count": 24,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-19T16:45:08.593044+00:00"
+    },
+    {
+      "source": "books",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/books/shard-000062/manifest.json",
+      "count": 1000,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-19T16:48:23.832838+00:00"
+    },
+    {
+      "source": "books",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/books/shard-000063/manifest.json",
+      "count": 24,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-19T16:51:24.954317+00:00"
+    },
+    {
+      "source": "books",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/books/shard-000064/manifest.json",
+      "count": 1000,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-19T16:54:46.996984+00:00"
+    },
+    {
+      "source": "books",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/books/shard-000065/manifest.json",
+      "count": 24,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-19T16:58:08.297245+00:00"
+    },
+    {
+      "source": "books",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/books/shard-000066/manifest.json",
+      "count": 1000,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-19T17:01:49.500480+00:00"
+    },
+    {
+      "source": "books",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/books/shard-000067/manifest.json",
+      "count": 24,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-19T17:05:25.422742+00:00"
+    },
+    {
+      "source": "books",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/books/shard-000068/manifest.json",
+      "count": 1000,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-19T17:09:13.326542+00:00"
+    },
+    {
+      "source": "books",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/books/shard-000069/manifest.json",
+      "count": 24,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-19T17:12:34.045248+00:00"
+    },
+    {
+      "source": "books",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/books/shard-000070/manifest.json",
+      "count": 1000,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-19T17:16:00.967864+00:00"
+    },
+    {
+      "source": "books",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/books/shard-000071/manifest.json",
+      "count": 24,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-19T17:19:03.374776+00:00"
+    },
+    {
+      "source": "books",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/books/shard-000072/manifest.json",
+      "count": 1000,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-19T17:22:28.149207+00:00"
+    },
+    {
+      "source": "books",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/books/shard-000073/manifest.json",
+      "count": 24,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-19T17:25:38.600553+00:00"
+    },
+    {
+      "source": "books",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/books/shard-000074/manifest.json",
+      "count": 1000,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-19T17:29:07.792447+00:00"
+    },
+    {
+      "source": "books",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/books/shard-000075/manifest.json",
+      "count": 24,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-19T17:32:27.196659+00:00"
+    },
+    {
+      "source": "books",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/books/shard-000076/manifest.json",
+      "count": 1000,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-19T17:36:22.865329+00:00"
+    },
+    {
+      "source": "books",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/books/shard-000077/manifest.json",
+      "count": 24,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-19T17:39:34.560515+00:00"
+    },
+    {
+      "source": "books",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/books/shard-000078/manifest.json",
+      "count": 1000,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-19T17:42:34.634083+00:00"
+    },
+    {
+      "source": "books",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/books/shard-000079/manifest.json",
+      "count": 24,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-19T17:45:36.651231+00:00"
+    },
+    {
+      "source": "books",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/books/shard-000080/manifest.json",
+      "count": 1000,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-19T17:48:57.771465+00:00"
+    },
+    {
+      "source": "books",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/books/shard-000081/manifest.json",
+      "count": 24,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-19T17:51:38.788709+00:00"
+    },
+    {
+      "source": "books",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/books/shard-000082/manifest.json",
+      "count": 1000,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-19T17:54:43.960825+00:00"
+    },
+    {
+      "source": "books",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/books/shard-000083/manifest.json",
+      "count": 24,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-19T17:58:07.331956+00:00"
+    },
+    {
+      "source": "books",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/books/shard-000084/manifest.json",
+      "count": 1000,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-19T18:01:41.733628+00:00"
+    },
+    {
+      "source": "books",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/books/shard-000085/manifest.json",
+      "count": 24,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-19T18:05:04.409724+00:00"
+    },
+    {
+      "source": "books",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/books/shard-000086/manifest.json",
+      "count": 1000,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-19T18:11:14.050433+00:00"
+    },
+    {
+      "source": "books",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/books/shard-000087/manifest.json",
+      "count": 24,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-19T18:11:29.008743+00:00"
+    },
+    {
+      "source": "books",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/books/shard-000088/manifest.json",
+      "count": 1000,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-19T18:14:52.090146+00:00"
+    },
+    {
+      "source": "books",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/books/shard-000089/manifest.json",
+      "count": 24,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-19T18:17:50.370858+00:00"
+    },
+    {
+      "source": "books",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/books/shard-000090/manifest.json",
+      "count": 1000,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-19T18:21:03.758937+00:00"
+    },
+    {
+      "source": "books",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/books/shard-000091/manifest.json",
+      "count": 24,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-19T18:23:48.658303+00:00"
+    },
+    {
+      "source": "books",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/books/shard-000092/manifest.json",
+      "count": 1000,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-19T18:26:47.950179+00:00"
+    },
+    {
+      "source": "books",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/books/shard-000093/manifest.json",
+      "count": 24,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-19T18:28:56.783904+00:00"
+    },
+    {
+      "source": "books",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/books/shard-000094/manifest.json",
+      "count": 1000,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-19T18:34:21.512748+00:00"
+    },
+    {
+      "source": "books",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/books/shard-000095/manifest.json",
+      "count": 24,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-19T18:36:34.772828+00:00"
+    },
+    {
+      "source": "books",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/books/shard-000096/manifest.json",
+      "count": 1000,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-19T18:42:16.255319+00:00"
+    },
+    {
+      "source": "books",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/books/shard-000097/manifest.json",
+      "count": 24,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-19T18:43:10.162915+00:00"
+    },
+    {
+      "source": "books",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/books/shard-000098/manifest.json",
+      "count": 1000,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-19T18:47:37.693442+00:00"
+    },
+    {
+      "source": "books",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/books/shard-000099/manifest.json",
+      "count": 24,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-19T18:48:19.257607+00:00"
+    },
+    {
+      "source": "books",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/books/shard-000100/manifest.json",
+      "count": 1000,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-19T18:51:37.527733+00:00"
+    },
+    {
+      "source": "books",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/books/shard-000101/manifest.json",
+      "count": 24,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-19T18:52:22.559845+00:00"
+    },
+    {
+      "source": "books",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/books/shard-000102/manifest.json",
+      "count": 1000,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-19T18:56:16.752715+00:00"
+    },
+    {
+      "source": "books",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/books/shard-000103/manifest.json",
+      "count": 24,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-19T18:57:16.330682+00:00"
+    },
+    {
+      "source": "books",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/books/shard-000104/manifest.json",
+      "count": 1000,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-19T19:01:05.508817+00:00"
+    },
+    {
+      "source": "books",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/books/shard-000105/manifest.json",
+      "count": 24,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-19T19:01:52.474248+00:00"
+    },
+    {
+      "source": "books",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/books/shard-000106/manifest.json",
+      "count": 1000,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-19T19:06:17.128243+00:00"
+    },
+    {
+      "source": "books",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/books/shard-000107/manifest.json",
+      "count": 24,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-19T19:07:06.518024+00:00"
+    },
+    {
+      "source": "books",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/books/shard-000108/manifest.json",
+      "count": 193,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-19T19:07:40.559275+00:00"
+    },
+    {
+      "source": "books",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/books/shard-000109/manifest.json",
+      "count": 1000,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-19T19:12:02.650374+00:00"
+    },
+    {
+      "source": "books",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/books/shard-000110/manifest.json",
+      "count": 24,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-19T19:13:13.613108+00:00"
+    },
+    {
+      "source": "books",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/books/shard-000111/manifest.json",
+      "count": 256,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-19T19:14:23.779333+00:00"
+    },
+    {
+      "source": "books",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/books/shard-000112/manifest.json",
+      "count": 8,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-20T16:37:39.271409+00:00"
+    },
+    {
+      "source": "books",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/books/shard-000113/manifest.json",
+      "count": 1000,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T00:51:50.826082+00:00"
+    },
+    {
+      "source": "books",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/books/shard-000114/manifest.json",
+      "count": 1000,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T01:01:16.883974+00:00"
+    },
+    {
+      "source": "books",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/books/shard-000115/manifest.json",
+      "count": 96,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T08:02:38.327031+00:00"
+    }
+  ],
+  "universal_snapshot": {
+    "count": 2304804,
+    "units": 6438,
+    "updated_at": "2026-07-22T11:27:14+00:00"
+  }
+}
